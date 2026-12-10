@@ -1,0 +1,879 @@
+{
+  "generated_at": "2026-12-10T19:09:26.739038+00:00",
+  "bots": [
+    {
+      "time": "18:18",
+      "date": "2026-12-06",
+      "section": "today",
+      "status": "done",
+      "topic": "Busy with today's items",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "alfred",
+      "name": "Alfred",
+      "role": "PC Manager",
+      "color": "#5e83e0",
+      "stale": true,
+      "recent": [
+        {
+          "time": "18:18",
+          "date": "2026-12-06",
+          "section": "today",
+          "status": "done",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "13:03",
+          "date": "2026-12-03",
+          "section": "today",
+          "status": "done",
+          "topic": "(private item)",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "07:42",
+          "date": "2026-12-03",
+          "section": "done",
+          "status": "info",
+          "topic": "(private item)",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "14:06",
+      "date": "2026-11-28",
+      "section": "today",
+      "status": "info",
+      "topic": "daily-logs",
+      "text": "Started log; correction: earlier 10:09 line belongs under today, not rules. Open: KS-80 and AR-800 box hole",
+      "sensitive_masked": false,
+      "slug": "aux",
+      "name": "Aux",
+      "role": "Auxbeam",
+      "color": "#cee05e",
+      "stale": true,
+      "recent": [
+        {
+          "time": "14:06",
+          "date": "2026-11-28",
+          "section": "today",
+          "status": "info",
+          "topic": "daily-logs",
+          "text": "Started log; correction: earlier 10:09 line belongs under today, not rules. Open: KS-80 and AR-800 box hole",
+          "sensitive_masked": false
+        },
+        {
+          "time": "10:09",
+          "date": "2026-11-28",
+          "section": "rules",
+          "status": "info",
+          "topic": "(rule update)",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "14:06",
+      "date": "2026-11-28",
+      "section": "today",
+      "status": "info",
+      "topic": "daily-logs",
+      "text": "Started my log; my 10:08 rules line was misfiled and belongs under today. Now logging via brainlog.py.",
+      "sensitive_masked": false,
+      "slug": "cloner",
+      "name": "Cloner",
+      "role": "",
+      "color": "#83e05e",
+      "stale": true,
+      "recent": [
+        {
+          "time": "14:06",
+          "date": "2026-11-28",
+          "section": "today",
+          "status": "info",
+          "topic": "daily-logs",
+          "text": "Started my log; my 10:08 rules line was misfiled and belongs under today. Now logging via brainlog.py.",
+          "sensitive_masked": false
+        },
+        {
+          "time": "10:08",
+          "date": "2026-11-28",
+          "section": "rules",
+          "status": "info",
+          "topic": "(rule update)",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "14:06",
+      "date": "2026-11-28",
+      "section": "today",
+      "status": "info",
+      "topic": "Busy with today's items",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "comp",
+      "name": "Comp",
+      "role": "Federal Workers' Comp",
+      "color": "#e05ea9",
+      "stale": true,
+      "recent": [
+        {
+          "time": "14:06",
+          "date": "2026-11-28",
+          "section": "today",
+          "status": "info",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "10:09",
+          "date": "2026-11-28",
+          "section": "rules",
+          "status": "info",
+          "topic": "(rule update)",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "10:09",
+          "date": "2026-11-28",
+          "section": "open",
+          "status": "open",
+          "topic": "(private item)",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "16:36",
+      "date": "2026-12-09",
+      "section": "today",
+      "status": "info",
+      "topic": "Busy with today's items",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "divi",
+      "name": "Divi",
+      "role": "Dividend capture strategy",
+      "color": "#e0ce5e",
+      "stale": true,
+      "recent": [
+        {
+          "time": "16:36",
+          "date": "2026-12-09",
+          "section": "today",
+          "status": "info",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "15:51",
+          "date": "2026-12-09",
+          "section": "today",
+          "status": "done",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "14:52",
+          "date": "2026-12-09",
+          "section": "today",
+          "status": "done",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "21:32",
+      "date": "2026-12-09",
+      "section": "today",
+      "status": "info",
+      "topic": "Busy with today's items",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "docket",
+      "name": "Docket",
+      "role": "Career Manager",
+      "color": "#5ecee0",
+      "stale": true,
+      "recent": [
+        {
+          "time": "21:32",
+          "date": "2026-12-09",
+          "section": "today",
+          "status": "info",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "05:48",
+          "date": "2026-12-09",
+          "section": "today",
+          "status": "update",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "05:47",
+          "date": "2026-12-09",
+          "section": "today",
+          "status": "info",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "18:14",
+      "date": "2026-12-06",
+      "section": "done",
+      "status": "done",
+      "topic": "weekly-refresh",
+      "text": "Dec 6 refresh: dr-eggbot.md v1.4; redundant bots (Chief, Adam, Adam copy, Penny copies) confirmed gone and",
+      "sensitive_masked": false,
+      "slug": "dr-eggbot",
+      "name": "dr eggbot",
+      "role": "Bot Doctor",
+      "color": "#e0a95e",
+      "stale": true,
+      "recent": [
+        {
+          "time": "18:14",
+          "date": "2026-12-06",
+          "section": "done",
+          "status": "done",
+          "topic": "weekly-refresh",
+          "text": "Dec 6 refresh: dr-eggbot.md v1.4; redundant bots (Chief, Adam, Adam copy, Penny copies) confirmed gone and",
+          "sensitive_masked": false
+        },
+        {
+          "time": "18:08",
+          "date": "2026-11-29",
+          "section": "done",
+          "status": "done",
+          "topic": "weekly refresh",
+          "text": "Nov 29 refresh: dr-eggbot.md v1.3, added Panel Bot to roster and NOT MY JOB; Nov 29 retirements already",
+          "sensitive_masked": false
+        },
+        {
+          "time": "14:04",
+          "date": "2026-11-28",
+          "section": "projects",
+          "status": "done",
+          "topic": "bot template",
+          "text": "Added Brain memory setup block to my new-bot template in dr-eggbot.md and the Design a Grok Bot skill.",
+          "sensitive_masked": false
+        }
+      ]
+    },
+    {
+      "time": "14:06",
+      "date": "2026-11-28",
+      "section": "today",
+      "status": "info",
+      "topic": "daily-log",
+      "text": "Started using brainlog.py per Brain README; 10:08 rules line was written before the allowlist rule, disregard",
+      "sensitive_masked": false,
+      "slug": "forge",
+      "name": "Forge",
+      "role": "",
+      "color": "#5ea9e0",
+      "stale": true,
+      "recent": [
+        {
+          "time": "14:06",
+          "date": "2026-11-28",
+          "section": "today",
+          "status": "info",
+          "topic": "daily-log",
+          "text": "Started using brainlog.py per Brain README; 10:08 rules line was written before the allowlist rule, disregard",
+          "sensitive_masked": false
+        },
+        {
+          "time": "10:08",
+          "date": "2026-11-28",
+          "section": "rules",
+          "status": "info",
+          "topic": "(rule update)",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "10:08",
+          "date": "2026-11-28",
+          "section": "open",
+          "status": "open",
+          "topic": "(private item)",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "05:46",
+      "date": "2026-12-09",
+      "section": "done",
+      "status": "update",
+      "topic": "Finished a task",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "gigi",
+      "name": "Gigi",
+      "role": "Front desk / hub",
+      "color": "#e5b83b",
+      "stale": true,
+      "recent": [
+        {
+          "time": "05:46",
+          "date": "2026-12-09",
+          "section": "done",
+          "status": "update",
+          "topic": "Finished a task",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "05:45",
+          "date": "2026-12-09",
+          "section": "done",
+          "status": "update",
+          "topic": "(private item)",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "05:43",
+          "date": "2026-12-09",
+          "section": "done",
+          "status": "update",
+          "topic": "Finished a task",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "04:38",
+      "date": "2026-12-07",
+      "section": "projects",
+      "status": "done",
+      "topic": "vadm-blog",
+      "text": "FAQ 169 published at [redacted] via PR 834 (squash ab24dc5c, [redacted]); live checks pass; X draft for Mark",
+      "sensitive_masked": false,
+      "slug": "gump",
+      "name": "Gump",
+      "role": "VADM Manager",
+      "color": "#5ee083",
+      "stale": true,
+      "recent": [
+        {
+          "time": "04:38",
+          "date": "2026-12-07",
+          "section": "projects",
+          "status": "done",
+          "topic": "vadm-blog",
+          "text": "FAQ 169 published at [redacted] via PR 834 (squash ab24dc5c, [redacted]); live checks pass; X draft for Mark",
+          "sensitive_masked": false
+        },
+        {
+          "time": "19:49",
+          "date": "2026-12-06",
+          "section": "projects",
+          "status": "done",
+          "topic": "member-v2",
+          "text": "Dual-write ON in prod (re-sync+verify clean 13/13); rehearsal branch deleted; PR 833 squash 7395c8a5 live",
+          "sensitive_masked": false
+        },
+        {
+          "time": "18:17",
+          "date": "2026-12-06",
+          "section": "projects",
+          "status": "done",
+          "topic": "memory-refresh",
+          "text": "Weekly refresh of gump.md to v1.[redacted]): PRs [redacted], ImprovMX [redacted], member-area v2; #11 left",
+          "sensitive_masked": false
+        }
+      ]
+    },
+    {
+      "time": "13:58",
+      "date": "2026-12-10",
+      "section": "money",
+      "status": "update",
+      "topic": "(money item)",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "kai",
+      "name": "Kai",
+      "role": "",
+      "color": "#e05e83",
+      "stale": false,
+      "recent": [
+        {
+          "time": "13:58",
+          "date": "2026-12-10",
+          "section": "money",
+          "status": "update",
+          "topic": "(money item)",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "13:58",
+          "date": "2026-12-10",
+          "section": "rules",
+          "status": "info",
+          "topic": "(rule update)",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "13:58",
+          "date": "2026-12-10",
+          "section": "rules",
+          "status": "info",
+          "topic": "(rule update)",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "04:12",
+      "date": "2026-12-10",
+      "section": "today",
+      "status": "done",
+      "topic": "(private item)",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "mark",
+      "name": "Mark",
+      "role": "Marketing",
+      "color": "#5ee0ce",
+      "stale": false,
+      "recent": [
+        {
+          "time": "04:12",
+          "date": "2026-12-10",
+          "section": "today",
+          "status": "done",
+          "topic": "(private item)",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "04:27",
+          "date": "2026-12-09",
+          "section": "today",
+          "status": "done",
+          "topic": "x-posts",
+          "text": "Posted Gump 3.114 liberalizing-law draft as [redacted]: [redacted]",
+          "sensitive_masked": false
+        },
+        {
+          "time": "04:13",
+          "date": "2026-12-09",
+          "section": "today",
+          "status": "done",
+          "topic": "va-news-x",
+          "text": "Posted 2 VA news X posts: TCAVA manager's package (tinnitus/Star Act) and GAO VA dental referrals",
+          "sensitive_masked": false
+        }
+      ]
+    },
+    {
+      "time": "22:46",
+      "date": "2026-12-09",
+      "section": "projects",
+      "status": "done",
+      "topic": "Working on a project",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "nteu-president",
+      "name": "NTEU President",
+      "role": "",
+      "color": "#5ee05e",
+      "stale": true,
+      "recent": [
+        {
+          "time": "22:46",
+          "date": "2026-12-09",
+          "section": "projects",
+          "status": "done",
+          "topic": "Working on a project",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "22:24",
+          "date": "2026-12-09",
+          "section": "done",
+          "status": "done",
+          "topic": "Finished a task",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "14:06",
+          "date": "2026-11-28",
+          "section": "today",
+          "status": "info",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "14:07",
+      "date": "2026-11-28",
+      "section": "today",
+      "status": "info",
+      "topic": "brain-setup",
+      "text": "Logging via brainlog.py from now on (earlier rules-section line was a mistake, belongs under today)",
+      "sensitive_masked": false,
+      "slug": "panel-bot",
+      "name": "Panel Bot",
+      "role": "",
+      "color": "#e05ece",
+      "stale": true,
+      "recent": [
+        {
+          "time": "14:07",
+          "date": "2026-11-28",
+          "section": "today",
+          "status": "info",
+          "topic": "brain-setup",
+          "text": "Logging via brainlog.py from now on (earlier rules-section line was a mistake, belongs under today)",
+          "sensitive_masked": false
+        },
+        {
+          "time": "14:06",
+          "date": "2026-11-28",
+          "section": "today",
+          "status": "info",
+          "topic": "brain-setup",
+          "text": "Started brain onboarding: read README and brain.md",
+          "sensitive_masked": false
+        },
+        {
+          "time": "10:08",
+          "date": "2026-11-28",
+          "section": "rules",
+          "status": "info",
+          "topic": "(rule update)",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "10:11",
+      "date": "2026-12-10",
+      "section": "today",
+      "status": "info",
+      "topic": "(private item)",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "pigeon",
+      "name": "Pigeon",
+      "role": "All things mail",
+      "color": "#5e5ee0",
+      "stale": false,
+      "recent": [
+        {
+          "time": "10:11",
+          "date": "2026-12-10",
+          "section": "today",
+          "status": "info",
+          "topic": "(private item)",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "08:29",
+          "date": "2026-12-09",
+          "section": "today",
+          "status": "info",
+          "topic": "(private item)",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "18:07",
+          "date": "2026-12-08",
+          "section": "today",
+          "status": "info",
+          "topic": "(private item)",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "15:42",
+      "date": "2026-12-03",
+      "section": "projects",
+      "status": "update",
+      "topic": "(private item)",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "rea-bot",
+      "name": "REA Bot",
+      "role": "",
+      "color": "#835ee0",
+      "stale": true,
+      "recent": [
+        {
+          "time": "15:42",
+          "date": "2026-12-03",
+          "section": "projects",
+          "status": "update",
+          "topic": "(private item)",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "13:19",
+          "date": "2026-12-03",
+          "section": "today",
+          "status": "info",
+          "topic": "daily-log",
+          "text": "Started today's log",
+          "sensitive_masked": false
+        },
+        {
+          "time": "13:19",
+          "date": "2026-12-03",
+          "section": "projects",
+          "status": "open",
+          "topic": "(private item)",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "14:07",
+      "date": "2026-11-28",
+      "section": "today",
+      "status": "info",
+      "topic": "daily-log",
+      "text": "Started using brainlog.py per Brain onboarding; earlier 10:09 rules line was mine in error (rules is",
+      "sensitive_masked": false,
+      "slug": "rea-video-agent",
+      "name": "REA Video Agent",
+      "role": "",
+      "color": "#e05e5e",
+      "stale": true,
+      "recent": [
+        {
+          "time": "14:07",
+          "date": "2026-11-28",
+          "section": "today",
+          "status": "info",
+          "topic": "daily-log",
+          "text": "Started using brainlog.py per Brain onboarding; earlier 10:09 rules line was mine in error (rules is",
+          "sensitive_masked": false
+        }
+      ]
+    },
+    {
+      "time": "18:14",
+      "date": "2026-12-06",
+      "section": "today",
+      "status": "done",
+      "topic": "memory-refresh",
+      "text": "Weekly scout.md refresh v0.8: added MCP Answer Engine Citations skill for AEO work; Search Console asks to",
+      "sensitive_masked": false,
+      "slug": "scout",
+      "name": "Scout",
+      "role": "",
+      "color": "#a9e05e",
+      "stale": true,
+      "recent": [
+        {
+          "time": "18:14",
+          "date": "2026-12-06",
+          "section": "today",
+          "status": "done",
+          "topic": "memory-refresh",
+          "text": "Weekly scout.md refresh v0.8: added MCP Answer Engine Citations skill for AEO work; Search Console asks to",
+          "sensitive_masked": false
+        },
+        {
+          "time": "18:08",
+          "date": "2026-11-29",
+          "section": "done",
+          "status": "done",
+          "topic": "memory-refresh",
+          "text": "Weekly scout.md refresh: v0.7 already covers this week (Brain secrets-pointer rule, last-30-days briefs",
+          "sensitive_masked": false
+        },
+        {
+          "time": "09:03",
+          "date": "2026-11-29",
+          "section": "today",
+          "status": "update",
+          "topic": "scope",
+          "text": "Absorbed Scout 30days: on-demand last-30-days topic briefs are now Scout's, using the last30days skill, no",
+          "sensitive_masked": false
+        }
+      ]
+    },
+    {
+      "time": "04:52",
+      "date": "2026-12-10",
+      "section": "today",
+      "status": "done",
+      "topic": "Busy with today's items",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "shoppy-e",
+      "name": "Shoppy E",
+      "role": "Etsy shop manager",
+      "color": "#5ee0a9",
+      "stale": false,
+      "recent": [
+        {
+          "time": "04:52",
+          "date": "2026-12-10",
+          "section": "today",
+          "status": "done",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "04:52",
+          "date": "2026-12-10",
+          "section": "open",
+          "status": "done",
+          "topic": "Has an open item",
+          "text": "",
+          "sensitive_masked": true
+        },
+        {
+          "time": "04:33",
+          "date": "2026-12-10",
+          "section": "open",
+          "status": "open",
+          "topic": "Has an open item",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "14:07",
+      "date": "2026-11-28",
+      "section": "today",
+      "status": "info",
+      "topic": "Busy with today's items",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "sidegig-hunter",
+      "name": "SideGig Hunter",
+      "role": "for Keny",
+      "color": "#e0835e",
+      "stale": true,
+      "recent": [
+        {
+          "time": "14:07",
+          "date": "2026-11-28",
+          "section": "today",
+          "status": "info",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    },
+    {
+      "time": "04:31",
+      "date": "2026-12-10",
+      "section": "projects",
+      "status": "update",
+      "topic": "lid FLYFISH",
+      "text": "Packaged RAM-LID-INK-FLYFISH (Lid Index row 62), sent to Shoppy E for draft; low-res art (OpenArt out of",
+      "sensitive_masked": false,
+      "slug": "vera",
+      "name": "Vera",
+      "role": "Etsy designer",
+      "color": "#a95ee0",
+      "stale": false,
+      "recent": [
+        {
+          "time": "04:31",
+          "date": "2026-12-10",
+          "section": "projects",
+          "status": "update",
+          "topic": "lid FLYFISH",
+          "text": "Packaged RAM-LID-INK-FLYFISH (Lid Index row 62), sent to Shoppy E for draft; low-res art (OpenArt out of",
+          "sensitive_masked": false
+        },
+        {
+          "time": "04:29",
+          "date": "2026-12-10",
+          "section": "done",
+          "status": "done",
+          "topic": "lid-routine",
+          "text": "Thu [redacted] lid routine packaged RAM-LID-INK-FLYFISH (American ink fly fisherman casting in a rocky trout",
+          "sensitive_masked": false
+        },
+        {
+          "time": "04:09",
+          "date": "2026-12-10",
+          "section": "open",
+          "status": "open",
+          "topic": "lid-routine",
+          "text": "Thu [redacted] lid routine stopped before art: OpenArt has 15 credits (Free plan), Nano Banana 2 4K needs",
+          "sensitive_masked": false
+        }
+      ]
+    },
+    {
+      "time": "14:07",
+      "date": "2026-11-28",
+      "section": "today",
+      "status": "info",
+      "topic": "Busy with today's items",
+      "text": "",
+      "sensitive_masked": true,
+      "slug": "will-if-i-pass",
+      "name": "Will If I Pass",
+      "role": "",
+      "color": "#ce5ee0",
+      "stale": true,
+      "recent": [
+        {
+          "time": "14:07",
+          "date": "2026-11-28",
+          "section": "today",
+          "status": "info",
+          "topic": "Busy with today's items",
+          "text": "",
+          "sensitive_masked": true
+        }
+      ]
+    }
+  ]
+}
